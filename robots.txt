@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Replace this URL after first deploy.
-Sitemap: https://YOUR-SITE.onrender.com/sitemap.xml
+Sitemap: https://all-in-one-web-cw5o.onrender.com/sitemap.xml
