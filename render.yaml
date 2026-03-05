@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: all-in-one-static
+    runtime: static
+    buildCommand: "echo No build step required"
+    staticPublishPath: .
+    routes:
+      - type: redirect
+        source: /index.html
+        destination: /
+      - type: redirect
+        source: /tatino.html
+        destination: /
+      - type: redirect
+        source: /tutu.html
+        destination: /
+      - type: redirect
+        source: /tutututut.html
+        destination: /

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace this URL after first deploy.
+Sitemap: https://YOUR-SITE.onrender.com/sitemap.xml
